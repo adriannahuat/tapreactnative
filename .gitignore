@@ -1,3 +1,10 @@
+
+node_modules/
+android/.gradle/
+android/build/
+android/app/build/
+.env
+
 # OSX
 #
 .DS_Store
